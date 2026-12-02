@@ -18,3 +18,8 @@ Run `bash -n` and static checks first. If behavior testing is authorized, use a 
 
 ## Completion receipt
 Record baseline/commit SHA, exact static/tests, privileged operations (normally none), security review and deployment status.
+
+## Organization-wide project navigation
+
+For cross-project context, read the [HooshDigital Portfolio Catalog](https://github.com/hooshedigital/hoosh-project-catalog), especially its [machine-readable project registry](https://github.com/hooshedigital/hoosh-project-catalog/blob/main/catalog/projects.json) and [agent onboarding contract](https://github.com/hooshedigital/hoosh-project-catalog/blob/main/docs/AGENT_ONBOARDING.md). Use the exact project ID and repository mapping. This repository's local `AGENTS.md` remains authoritative for its specific technical and security boundaries.
+
